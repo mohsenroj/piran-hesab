@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Vazirmatn', sans-serif;
+  background: #f3f5f9;
+  color: #17243b;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  direction: rtl;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #101d36;
+  color: white;
+  padding: 28px 18px;
+}
+
+.sidebar h2 {
+  color: #e2bd70;
+  margin-bottom: 0;
+}
+
+.brand {
+  color: #aeb9ca;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  text-align: right;
+  padding: 13px;
+  margin: 7px 0;
+  border: 0;
+  border-radius: 9px;
+  color: #e4e9f1;
+  background: transparent;
+  font-size: 14px;
+}
+
+.sidebar button.active,
+.sidebar button:hover {
+  background: #d3aa5b;
+  color: #101d36;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 25px;
+}
+
+header p {
+  color: #7d8798;
+  font-size: 13px;
+}
+
+.admin {
+  background: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.cards article {
+  background: white;
+  padding: 23px;
+  border-radius: 14px;
+  border: 1px solid #e8ebf1;
+}
+
+.cards span {
+  display: block;
+  color: #7d8798;
+  font-size: 13px;
+}
+
+.cards strong {
+  display: block;
+  color: #bd9144;
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.welcome {
+  background: white;
+  margin-top: 25px;
+  padding: 28px;
+  border-radius: 14px;
+  border-right: 4px solid #d3aa5b;
+}
+
+.welcome p {
+  color: #7d8798;
+}
+
+@media (max-width: 700px) {
+  .app {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .sidebar h2,
+  .brand {
+    text-align: center;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+    margin: 3px;
+  }
+
+  .main {
+    padding: 18px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 19px;
+  }
+}
